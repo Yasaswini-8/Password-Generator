@@ -1,0 +1,29 @@
+@echo off
+echo Downloading JUnit 5 dependencies...
+
+echo Downloading junit-jupiter-5.8.1.jar...
+curl -L -o "libs/junit-jupiter-5.8.1.jar" "https://repo1.maven.org/maven2/org/junit/jupiter/junit-jupiter/5.8.1/junit-jupiter-5.8.1.jar"
+
+echo Downloading junit-jupiter-api-5.8.1.jar...
+curl -L -o "libs/junit-jupiter-api-5.8.1.jar" "https://repo1.maven.org/maven2/org/junit/jupiter/junit-jupiter-api/5.8.1/junit-jupiter-api-5.8.1.jar"
+
+echo Downloading opentest4j-1.2.0.jar...
+curl -L -o "libs/opentest4j-1.2.0.jar" "https://repo1.maven.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar"
+
+echo Downloading junit-platform-commons-1.8.1.jar...
+curl -L -o "libs/junit-platform-commons-1.8.1.jar" "https://repo1.maven.org/maven2/org/junit/platform/junit-platform-commons/1.8.1/junit-platform-commons-1.8.1.jar"
+
+echo Downloading apiguardian-api-1.1.2.jar...
+curl -L -o "libs/apiguardian-api-1.1.2.jar" "https://repo1.maven.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar"
+
+echo Downloading junit-jupiter-params-5.8.1.jar...
+curl -L -o "libs/junit-jupiter-params-5.8.1.jar" "https://repo1.maven.org/maven2/org/junit/jupiter/junit-jupiter-params/5.8.1/junit-jupiter-params-5.8.1.jar"
+
+echo Downloading junit-jupiter-engine-5.8.1.jar...
+curl -L -o "libs/junit-jupiter-engine-5.8.1.jar" "https://repo1.maven.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.8.1/junit-jupiter-engine-5.8.1.jar"
+
+echo Downloading junit-platform-engine-1.8.1.jar...
+curl -L -o "libs/junit-platform-engine-1.8.1.jar" "https://repo1.maven.org/maven2/org/junit/platform/junit-platform-engine/1.8.1/junit-platform-engine-1.8.1.jar"
+
+echo JUnit 5 dependencies downloaded successfully!
+pause
