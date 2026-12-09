@@ -1,35 +1,50 @@
-# Password-Generator
+# Password Generator
 
-This project is a Java Console Application to generate random passwords and perform password strength checks.
+A Java application that generates strong, random passwords based on the length and character types you choose.
 
-## Introduction
+## Features
+- Generate random passwords of custom length
+- Choose character types: uppercase, lowercase, numbers, symbols
+- [Password strength check]
+- [Save generated passwords to a MySQL database]
+- Unit tests with JUnit
 
-I decided to build this project during the Winter Break of my second year after taking the Object-Oriented Effective Java Programming course. I wanted to build something interesting with Java to practice and see what I could do on my own. However, I still wasn't sure what I wanted to do. Then one night, while explaining to my father the importance of having a strong password for his social media accounts, I got the idea of creating a random password generator. A week later, it was done. 
+## Tech Stack
+| Layer | Technology |
+|---|---|
+| Language | Java |
+| Database | [MySQL, via JDBC driver] |
+| Testing | JUnit |
+| IDE | IntelliJ IDEA |
 
-While working on it, I decided to include a password strength checker feature that checks the overall strength of the entered password. I was pretty happy with how it turned out, but I realized that it was not very straightforward to use for someone who does not know how it is supposed to work. So, I decided to create a GUI for the application for the next step, which is available in the Password-Services repository.
+## Project Structure
+```
+Password-Generator/
+  Password Generator/      Source code
+  download-junit.bat       Downloads the JUnit library
+  download-mysql-driver.bat  Downloads the MySQL JDBC driver
+```
 
-## Functionalities
+## How to Run
+1. Install JDK 17 or later
+2. Clone the repo:
+```bash
+git clone https://github.com/Yasaswini-8/Password-Generator.git
+```
+3. Run `download-junit.bat` and `download-mysql-driver.bat` to get the libraries
+4. Open the project in IntelliJ IDEA
+5. [Set your database details if the app uses MySQL]
+6. Run the `Main` class
 
-### 1. Generating a Password:
+## Example
+```
+Enter password length: 12
+Generated password: aB3$kL9#xP2!
+```
 
-- The user answers with "Yes" or "No" to questions about using uppercase letters, lowercase letters, numbers, or symbols.
-- The user then enters the desired length of the password.
-- A password alphabet is generated based on the user's answers, which is a string containing the chosen characters.
-- Random characters from the password alphabet are selected and combined to form a completely random string according to the user's preferences.
-- The randomly generated password is then displayed on the console.
+## Future Improvements
+- [Add a GUI with JavaFX or Swing]
+- [Add a copy to clipboard button]
 
-### 2. Checking a Password's Strength:
-
-The strength check is based on the following criteria:
-- The password uses uppercase letters.
-- The password uses lowercase letters.
-- The password uses numbers.
-- The password uses symbols.
-- The length of the password is 8 or more (8 is often the minimum required length for a decent password).
-- The length of the password is 16 or more (16 is considered to be the minimum length for a good password).
-
-These criteria are used to calculate a score for the password, which determines the message displayed to the user indicating the strength of the password (weak/medium/good/great).
-
-### 3. Displaying Useful Information:
-
-This is a minor feature that displays information for the user on the console about password security, such as avoiding using the same password twice, avoiding character repetition, keyboard patterns, dictionary words, letter or number sequences, etc.
+## Author
+Yasaswini Tungala
